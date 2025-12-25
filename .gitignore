@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+frontend/dist/
+frontend/dist-ssr/
+
+# Environment variables
+.env
+*.local
+
+# IDEs and Editors
+.vscode/
+.idea/
+.DS_Store
+
+# PHP specific
+php-backend/public/uploads/*
+!php-backend/public/uploads/.gitkeep
+*.log
+
+# Misc
+.cursor/
+

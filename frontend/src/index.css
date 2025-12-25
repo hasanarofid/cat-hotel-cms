@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --font-sans: 'Quicksand', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+/* Custom colors matching the design */
+@theme {
+  --color-brand-primary: #fbd691;
+  --color-brand-secondary: #fef9f1;
+  --color-brand-dark: #3d342d;
+}
